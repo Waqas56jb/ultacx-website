@@ -8,7 +8,7 @@ import { company } from '../data/content.js'
 
 export default function AboutPage() {
   return (
-    <SiteLayout title={`About Us | ${company.name}`} skipHref="#company">
+    <SiteLayout title={`About Us | ${company.name}`} skipHref="#about">
       <AboutCompany />
       <About />
       <CoreValues />

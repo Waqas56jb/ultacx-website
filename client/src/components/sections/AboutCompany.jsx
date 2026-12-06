@@ -13,7 +13,7 @@ import { aboutCompany } from '../../data/content.js'
  */
 export default function AboutCompany() {
   return (
-    <Section id="company" tone="light">
+    <Section id="about" tone="light">
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="lg:col-span-5">
           <SectionHeading
