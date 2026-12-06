@@ -8,6 +8,7 @@ export const company = {
   name: 'ULTA CX LTD',
   shortName: 'ULTA CX',
   tagline: 'Customer Experience Solutions',
+  logoTagline: 'Empowering Businesses. Developing Talent. Creating Opportunities.',
   promise: 'Delivering Better Customer Experiences',
   copyright: '© 2026 ULTA CX Ltd. All Rights Reserved.',
 }
@@ -92,20 +93,20 @@ export const about = {
   ],
   mission: {
     title: 'Our Mission',
-    body: 'To deliver reliable, professional, and scalable customer experience solutions that enable our clients to strengthen customer relationships while improving operational efficiency.',
+    body: 'To empower businesses through exceptional customer experience solutions, innovative workforce services and professional talent development while creating sustainable economic opportunities.',
   },
   vision: {
     title: 'Our Vision',
-    body: 'To become a trusted African customer experience and business process outsourcing partner serving businesses across the United States and international markets.',
+    body: 'To become a leading African business and workforce solutions company, recognized for service excellence, talent development, innovation and meaningful contributions to economic transformation.',
   },
   valuesHeading: 'Our Core Values',
   values: [
-    { icon: 'Sparkles', title: 'Service Excellence', body: 'Every customer interaction matters.' },
-    { icon: 'ShieldCheck', title: 'Integrity', body: 'We operate transparently, responsibly, and professionally.' },
-    { icon: 'Users', title: 'People', body: 'We invest in talented people who represent our clients with confidence.' },
-    { icon: 'Gem', title: 'Quality', body: 'We continuously monitor and improve service delivery.' },
-    { icon: 'Handshake', title: 'Partnership', body: 'We operate as an extension of our clients’ businesses.' },
-    { icon: 'Lightbulb', title: 'Innovation', body: 'We embrace technology and better ways of serving customers.' },
+    { icon: 'Sparkles', title: 'Excellence', body: 'Delivering exceptional quality across our services.' },
+    { icon: 'ShieldCheck', title: 'Integrity', body: 'Operating with transparency, accountability and professionalism.' },
+    { icon: 'GraduationCap', title: 'People Development', body: 'Investing in talent and continuous professional growth.' },
+    { icon: 'Lightbulb', title: 'Innovation', body: 'Developing solutions that address evolving business and workforce needs.' },
+    { icon: 'Handshake', title: 'Partnership', body: 'Building sustainable relationships that deliver shared value.' },
+    { icon: 'UsersRound', title: 'Social Impact', body: 'Creating meaningful opportunities that improve livelihoods and strengthen communities.' },
   ],
 }
 
@@ -466,11 +467,13 @@ export const workforce = {
     'Through strategic employer partnerships and industry-driven workforce development, we aim to contribute to a more productive, competitive and inclusive Rwandan economy.',
   ],
   partnerHeading: 'Partner With Us',
+  partnerSubheading: 'Building Partnerships. Creating Lasting Impact.',
   partnerParagraphs: [
-    'We welcome collaboration with employers, investors, educational institutions, development organizations, and other stakeholders committed to workforce development and sustainable job creation.',
-    'Together, we can develop talent, strengthen businesses and create lasting economic opportunities.',
+    'At ULTA CX Ltd, we believe sustainable economic growth is driven by collaboration, investment in people and the creation of productive employment opportunities.',
+    'Through ULTA Workforce Solutions, we seek to establish strategic partnerships with businesses, investors, development institutions, government agencies and educational organizations to address workforce skills gaps and support enterprise growth within Rwanda.',
+    "Our long-term objective is to contribute to the creation of sustainable, high-paying employment opportunities, improve workforce productivity and support Rwanda's development as a competitive destination for business and skilled talent.",
+    'We welcome organizations that share our commitment to talent development, economic empowerment and inclusive growth.',
   ],
-  partnerClosing: "Let us build the future of Rwanda's workforce together.",
 }
 
 export const contact = {

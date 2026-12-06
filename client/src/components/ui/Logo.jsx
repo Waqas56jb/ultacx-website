@@ -33,11 +33,17 @@ export default function Logo({
         </span>
         <span
           className={[
-            'mt-0.5 block text-[9px] font-semibold uppercase tracking-[0.14em] sm:text-[10px]',
+            'mt-1 block max-w-[10rem] text-[8.5px] font-semibold uppercase leading-[1.35] tracking-[0.1em] sm:max-w-[17rem] sm:text-[9px] lg:max-w-[18.5rem] lg:text-[9.5px]',
             onDark ? 'text-navy-100/75' : 'text-navy-500',
           ].join(' ')}
         >
-          {company.tagline}
+          {/* Wrap only between the phrases, never inside one. */}
+          {company.logoTagline.split(/(?<=\.)\s+/).map((phrase, i) => (
+            <span key={phrase}>
+              {i > 0 && ' '}
+              <span className="whitespace-nowrap">{phrase}</span>
+            </span>
+          ))}
         </span>
       </span>
     </span>

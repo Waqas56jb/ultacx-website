@@ -144,19 +144,19 @@ function PartnerWithUs() {
         dark
         title={<TextReveal text={workforce.partnerHeading} as="span" stagger={60} delay={90} />}
       >
-        <div className="mt-7 space-y-4">
+        <Reveal delay={150}>
+          <p className="mt-6 text-balance font-display text-2xl leading-snug text-gradient-brand sm:text-3xl">
+            {workforce.partnerSubheading}
+          </p>
+        </Reveal>
+        <div className="mt-8 space-y-4">
           {workforce.partnerParagraphs.map((text, i) => (
-            <Reveal key={text} delay={170 + i * 70}>
+            <Reveal key={text} delay={220 + i * 70}>
               <p className="text-lg leading-relaxed text-navy-100/75">{text}</p>
             </Reveal>
           ))}
         </div>
-        <Reveal delay={340}>
-          <p className="mt-10 text-balance font-display text-2xl leading-snug text-gradient-brand sm:text-3xl">
-            {workforce.partnerClosing}
-          </p>
-        </Reveal>
-        <Reveal delay={460}>
+        <Reveal delay={520}>
           <div className="mt-10 flex justify-center">
             <Button href="/contact" size="lg" variant="onDark">
               {hero.primaryCta}
