@@ -59,8 +59,30 @@ export const home = {
   ],
 }
 
-export const about = {
+export const aboutCompany = {
   eyebrow: 'About Us',
+  heading: 'About ULTA CX Ltd',
+  lead: 'ULTA CX Ltd is a Rwanda-based business solutions company dedicated to transforming how organizations engage with customers, develop talent, and achieve sustainable growth.',
+  divisionsIntro:
+    'Our business is built around two complementary strategic divisions: Customer Experience Solutions and Workforce Solutions.',
+  divisions: [
+    {
+      icon: 'Headset',
+      title: 'Customer Experience Solutions',
+      body: 'Through our Customer Experience Solutions division, we provide customer support, business process outsourcing, and operational support services designed to enhance customer satisfaction and business performance.',
+    },
+    {
+      icon: 'Users',
+      title: 'Workforce Solutions',
+      body: 'Through ULTA Workforce Solutions, we focus on identifying, developing, and connecting skilled professionals with meaningful employment opportunities while supporting businesses seeking to establish or expand their operations within Rwanda.',
+    },
+  ],
+  closing:
+    "We believe that exceptional business performance begins with exceptional people. Our commitment extends beyond delivering services to developing talent, strengthening workforce capabilities, and contributing to Rwanda's economic transformation.",
+}
+
+export const about = {
+  eyebrow: 'Our Story',
   heading: 'Who We Are',
   paragraphs: [
     'ULTA CX Ltd is a customer experience and business process outsourcing company established to help organizations efficiently manage customer interactions while maintaining the quality and professionalism their customers expect.',
@@ -390,6 +412,67 @@ export const partner = {
   ctas: ['Request a Consultation', 'Request a Proposal', 'Become a Partner'],
 }
 
+export const workforce = {
+  title: 'ULTA Workforce Solutions',
+  tagline: 'Developing Talent. Creating Opportunities. Transforming Rwanda.',
+  whoHeading: 'Who We Are',
+  whoParagraphs: [
+    'ULTA Workforce Solutions is a strategic initiative of ULTA CX Ltd focused on talent development, workforce management and the creation of sustainable, high-value employment opportunities within Rwanda.',
+    'Our objective is to bridge the gap between workforce capabilities and industry requirements by developing skilled professionals and supporting businesses with their evolving workforce needs.',
+    "We believe Rwanda's talent is one of its greatest economic assets. Our commitment is to unlock this potential through employer-driven training, strategic partnerships and meaningful career opportunities.",
+  ],
+  solutionsHeading: 'Our Workforce Solutions',
+  solutions: [
+    {
+      icon: 'GraduationCap',
+      title: 'Talent Development and Professional Training',
+      body: 'We aim to develop industry-specific training programs that equip individuals with practical, technical and professional skills aligned with employer requirements.',
+    },
+    {
+      icon: 'Search',
+      title: 'Recruitment and Staffing Solutions',
+      body: 'Our approach connects businesses with qualified professionals through structured talent identification, candidate assessment and recruitment processes.',
+    },
+    {
+      icon: 'UsersRound',
+      title: 'Workforce Management',
+      body: 'We support organizations in developing productive and sustainable workforces through onboarding, performance development, employee engagement and workforce planning.',
+    },
+    {
+      icon: 'Handshake',
+      title: 'Enterprise Partnerships and Job Creation',
+      body: 'We seek to collaborate with businesses, investors, training institutions and development organizations to support enterprise expansion and facilitate the creation of sustainable, higher-paying jobs within Rwanda.',
+    },
+    {
+      icon: 'BadgeCheck',
+      title: 'Quality Assurance and Workforce Excellence',
+      body: 'Our approach emphasizes professional standards, regulatory compliance, operational excellence and continuous workforce improvement.',
+    },
+  ],
+  industriesHeading: 'Industries We Aim to Serve',
+  industries: [
+    { icon: 'Landmark', title: 'Banking and Financial Services' },
+    { icon: 'Factory', title: 'Manufacturing and Agro-processing' },
+    { icon: 'Plane', title: 'Aviation and Airport Services' },
+    { icon: 'Hotel', title: 'Hospitality and Tourism' },
+    { icon: 'Cpu', title: 'Information Technology' },
+    { icon: 'Truck', title: 'Logistics and Supply Chain' },
+    { icon: 'Headset', title: 'Customer Experience and Business Services' },
+    { icon: 'HeartPulse', title: 'Healthcare and Professional Services' },
+  ],
+  commitmentHeading: 'Our Commitment to Rwanda',
+  commitmentParagraphs: [
+    'Our vision extends beyond recruitment. We are committed to developing local talent, supporting business growth and facilitating access to meaningful employment opportunities that improve livelihoods and retain skilled professionals within Rwanda.',
+    'Through strategic employer partnerships and industry-driven workforce development, we aim to contribute to a more productive, competitive and inclusive Rwandan economy.',
+  ],
+  partnerHeading: 'Partner With Us',
+  partnerParagraphs: [
+    'We welcome collaboration with employers, investors, educational institutions, development organizations, and other stakeholders committed to workforce development and sustainable job creation.',
+    'Together, we can develop talent, strengthen businesses and create lasting economic opportunities.',
+  ],
+  partnerClosing: "Let us build the future of Rwanda's workforce together.",
+}
+
 export const contact = {
   eyebrow: 'Contact Us',
   heading: 'Let’s Talk',
@@ -426,6 +509,7 @@ export const nav = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
   { label: 'Services', href: '/services' },
+  { label: 'Workforce Solutions', href: '/workforce-solutions' },
   { label: 'Contact', href: '/contact' },
 ]
 

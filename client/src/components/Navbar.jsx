@@ -13,7 +13,7 @@ import { company, hero, nav } from '../data/content.js'
  * blurred bar with a hairline border once the page is scrolled. A 2px gradient
  * hairline along the bottom edge tracks reading progress.
  *
- * The full link row appears from `lg` up now that primary navigation is four
+ * The full link row appears from `lg` up now that primary navigation is five
  * pages. Below that the compact panel takes over.
  *
  * The compact panel is a SIBLING of <header>, not a child. The solid header

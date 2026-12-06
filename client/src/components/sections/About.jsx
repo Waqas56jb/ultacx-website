@@ -69,7 +69,7 @@ function AccentRule({ className = '', delay = 0 }) {
  */
 export default function About() {
   return (
-    <Section id="about" tone="light">
+    <Section id="about" tone="tint">
       {/* Intro: asymmetric editorial split */}
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="lg:col-span-5">
