@@ -125,8 +125,8 @@ function MagneticButton({ children, ...props }) {
  *    the aurora and both glows sit *under* it, so the scrim still sets the
  *    floor for contrast (worst realistic sample behind the body copy measures
  *    ~5.3:1 for navy-100/75, up from ~3.5:1 before).
- *  - The heading and the closing gradient line are word-revealed, the closing
- *    line delayed so it lands last, immediately before the CTAs.
+ *  - The heading is word-revealed; the CTAs arrive last. (Old closing
+ *    gradient line removed with the client's new partnership copy.)
  *
  * Every layer above is decorative, aria-hidden and pointer-events-none, and all
  * of it is inert under prefers-reduced-motion and on coarse pointers. Every
@@ -205,16 +205,6 @@ export default function Partner() {
                 className="mx-auto mt-12 h-px w-24 bg-gradient-to-r from-transparent via-gold-400/70 to-transparent"
               />
             </Reveal>
-
-            {/* The last line of the page: word-revealed on its own delay so it
-                resolves just before the buttons arrive. */}
-            <TextReveal
-              as="p"
-              text={partner.closing}
-              delay={340}
-              stagger={50}
-              className="mt-8 text-balance font-display text-2xl leading-snug text-gradient-brand sm:text-3xl"
-            />
 
             <Reveal delay={480}>
               <div className="mt-10 flex flex-col flex-wrap items-stretch justify-center gap-3.5 sm:flex-row sm:items-center sm:gap-4">

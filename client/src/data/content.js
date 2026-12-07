@@ -404,12 +404,13 @@ export const qualitySecurity = {
 
 export const partner = {
   eyebrow: 'Partner With ULTA CX',
-  heading: 'Your Customers Deserve Exceptional Support.',
+  heading: 'Building Partnerships. Creating Lasting Impact.',
   paragraphs: [
-    'Your customer service operation should strengthen your brand—not become an operational burden.',
-    'Whether you need 5 representatives or a larger dedicated customer experience team, ULTA CX can develop a solution aligned with your business requirements.',
+    'At ULTA CX Ltd, we believe sustainable economic growth is driven by collaboration, investment in people and the creation of productive employment opportunities.',
+    'Through ULTA Workforce Solutions, we seek to establish strategic partnerships with businesses, investors, development institutions, government agencies and educational organizations to address workforce skills gaps and support enterprise growth within Rwanda.',
+    "Our long-term objective is to contribute to the creation of sustainable, high-paying employment opportunities, improve workforce productivity and support Rwanda's development as a competitive destination for business and skilled talent.",
+    'We welcome organizations that share our commitment to talent development, economic empowerment and inclusive growth.',
   ],
-  closing: 'Let’s Build Your Customer Experience Team.',
   ctas: ['Request a Consultation', 'Request a Proposal', 'Become a Partner'],
 }
 
@@ -467,13 +468,8 @@ export const workforce = {
     'Through strategic employer partnerships and industry-driven workforce development, we aim to contribute to a more productive, competitive and inclusive Rwandan economy.',
   ],
   partnerHeading: 'Partner With Us',
-  partnerSubheading: 'Building Partnerships. Creating Lasting Impact.',
-  partnerParagraphs: [
-    'At ULTA CX Ltd, we believe sustainable economic growth is driven by collaboration, investment in people and the creation of productive employment opportunities.',
-    'Through ULTA Workforce Solutions, we seek to establish strategic partnerships with businesses, investors, development institutions, government agencies and educational organizations to address workforce skills gaps and support enterprise growth within Rwanda.',
-    "Our long-term objective is to contribute to the creation of sustainable, high-paying employment opportunities, improve workforce productivity and support Rwanda's development as a competitive destination for business and skilled talent.",
-    'We welcome organizations that share our commitment to talent development, economic empowerment and inclusive growth.',
-  ],
+  partnerSubheading: partner.heading,
+  partnerParagraphs: partner.paragraphs,
 }
 
 export const contact = {
@@ -482,6 +478,7 @@ export const contact = {
   intro: 'Looking for a reliable customer experience outsourcing partner?',
   body: 'Tell us about your customer support requirements and our team will contact you to discuss an appropriate solution.',
   formTitle: 'Contact Form',
+  successLine: 'Let’s Build Your Customer Experience Team.',
   submitLabel: 'Submit Request',
   // Field labels are verbatim from the client's content document.
   // Required fields are the four the client confirmed in chat; the rest

@@ -8,7 +8,7 @@ import TextReveal from '../ui/TextReveal.jsx'
 import TiltCard from '../ui/TiltCard.jsx'
 import Icon from '../ui/Icon.jsx'
 import useReducedMotion from '../../hooks/useReducedMotion.js'
-import { company, contact, home, partner, services } from '../../data/content.js'
+import { company, contact, home, services } from '../../data/content.js'
 
 /*
  * NOTE ON FACTS: the client supplied no email address, phone number, office
@@ -293,7 +293,7 @@ export default function Contact() {
                       Request received
                     </h4>
                     <p className="mx-auto mt-3 max-w-md text-balance font-display text-lg leading-snug text-navy-500">
-                      {partner.closing}
+                      {contact.successLine}
                     </p>
                     <div className="mt-8 flex justify-center">
                       <Button

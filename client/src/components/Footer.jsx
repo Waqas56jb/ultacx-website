@@ -6,7 +6,7 @@ import { company, contact, hero, legalLinks, nav } from '../data/content.js'
 
 /**
  * Site footer — the deep navy closing block.
- * Brand lockup + tagline, full site navigation, a route into the contact
+ * Full site navigation, a route into the contact
  * form, the legal row and a back-to-top affordance.
  *
  * NOTE: the client supplied no email address, phone number or office address,
@@ -32,34 +32,15 @@ export default function Footer() {
 
       <div className="container-x relative py-16 lg:py-20">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-8">
-          {/* Brand */}
-          <div className="lg:col-span-5">
-            <Reveal>
-              <Link
-                to="/"
-                className="inline-block overflow-hidden rounded-2xl bg-white p-3 shadow-soft ring-1 ring-white/10"
-              >
-                <img
-                  src="/logo.png"
-                  alt={company.name + ' — ' + company.tagline}
-                  width="1536"
-                  height="1024"
-                  loading="lazy"
-                  className="block h-auto w-[220px] sm:w-[260px]"
-                />
-              </Link>
-            </Reveal>
-          </div>
-
           {/* Navigation */}
-          <nav aria-label="Footer" className="lg:col-span-4">
+          <nav aria-label="Footer" className="lg:col-span-7">
             <Reveal>
               <h2 className="text-[11px] font-semibold uppercase tracking-[0.22em] text-azure-200">
                 Explore
               </h2>
             </Reveal>
 
-            <ul className="mt-6 grid grid-cols-1 gap-x-6 sm:grid-cols-2">
+            <ul className="mt-6 grid grid-cols-1 gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
               {nav.map((item, i) => (
                 <Reveal as="li" key={item.href} delay={i * 70}>
                   <Link
@@ -79,7 +60,7 @@ export default function Footer() {
           </nav>
 
           {/* Get in touch — routes to the on-page form; no contact details were supplied. */}
-          <div className="lg:col-span-3">
+          <div className="lg:col-span-4 lg:col-start-9">
             <Reveal>
               <h2 className="text-[11px] font-semibold uppercase tracking-[0.22em] text-azure-200">
                 Get In Touch
